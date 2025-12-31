@@ -1,0 +1,5 @@
+{
+  "name": "PDF Capybara",
+  "description": "An application with user authentication (login/signup) to extract specific details from PDF documents (symbol number, date, author, and conditional approval/mobilization/appointment details for single cadres) and display them in a table, with an option to download as an Excel-compatible CSV file.",
+  "requestFramePermissions": []
+}
